@@ -942,7 +942,7 @@ Here is a summary of what needs to be done:
 visible in the *Manage Files* window. By default, your files are now located
 under the `/storage` folder.
 
-[official documentation]: https://support.code42.com/hc/en-us/articles/14827668736279-Replace-your-device
+[official documentation]: https://support.crashplan.com/hc/en-us/articles/9199442505101-Replacing-your-device
 
 ## Why CrashPlan Self Update Is Disabled
 
@@ -972,7 +972,7 @@ maximum amount of memory CrashPlan is allowed to use. This can be done by:
      [Environment Variables](#environment-variables) section for more details.
   2. Using the [solution provided by CrashPlan] from its support site.
 
-[solution provided by CrashPlan]: https://support.code42.com/hc/en-us/articles/14827635282583-Adjust-Code42-agent-settings-for-memory-usage-with-large-backups
+[solution provided by CrashPlan]: https://support.crashplan.com/hc/en-us/articles/8865982662029-CrashPlan-app-crashes-or-restarts-with-out-of-memory-errors
 
 ### Inotify's Watch Limit
 
@@ -983,7 +983,7 @@ not the container.
 For more details, see the CrashPlan's [Linux real-time file watching errors]
 article.
 
-[Linux real-time file watching errors]: https://support.code42.com/hc/en-us/articles/14827708807959-Linux-real-time-file-watching-errors
+[Linux real-time file watching errors]: https://support.crashplan.com/hc/en-us/articles/8893427362829-Linux-real-time-file-watching-errors-in-CrashPlan
 
 #### Synology
 

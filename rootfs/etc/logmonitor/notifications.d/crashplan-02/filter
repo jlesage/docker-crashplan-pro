@@ -5,12 +5,10 @@ set -u # Treat unset variables as an error.
 
 LINE="$1"
 
-if echo "$LINE" | grep -q " Unable to add watch for path "; then
-    if echo "$LINE" | grep -q " errno: , 13"; then
-        # Exclude inotify errors related to improper permissions.  These are
-        # handled by another notification.
-        exit 1
-    fi
+# ENOSPC (28): inotify_add_watch failed because the per-user watch limit was
+# reached. Other failures, such as EACCES or ENOENT, are not this condition.
+# The number is anchored so values such as 280 are not treated as 28.
+if echo "$LINE" | grep -q " Unable to add watch for path .* errno: , 28[[:space:]]*$"; then
     exit 0
 fi
 

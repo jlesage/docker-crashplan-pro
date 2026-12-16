@@ -170,6 +170,12 @@ app:
           To fix this, [updating the container's image](#docker-image-update) to the
           latest version will also bring the latest version of CrashPlan.
   changelog:
+    - version: 26.12.2
+      date: 2026-12-16
+      changes:
+        - 'Updated CrashPlan to version 12.2.0.'
+        - 'Fixed the CrashPlan window crashing when scrolled.'
+        - 'Fixed incorrect warnings about the real-time file watching limit.'
     - version: 26.12.1
       date: 2026-12-05
       changes:
